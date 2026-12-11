@@ -19,7 +19,7 @@ services:
       - ${MAIL_PORT}:1025
 
   adminer:
-    image: adminer@sha256:bf7ea9bd62afd2d34045b4098ad68feb4a08ad9f75f28dc5d9b7d6d84d63005c
+    image: adminer@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5
     restart: always
     ports:
       - 8080:8080
